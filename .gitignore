@@ -1,0 +1,7 @@
+venv310/
+.env
+*.db
+__pycache__/
+encodings.pkl
+dataset/
+unknown_faces/

@@ -1,0 +1,10 @@
+Flask
+gunicorn
+opencv-python
+mediapipe
+face_recognition
+numpy
+openpyxl
+reportlab
+psycopg2-binary
+supabase
